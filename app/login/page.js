@@ -29,7 +29,7 @@ export default function LoginPage() {
   // If already logged in, redirect
   if (user) {
     router.push('/dashboard');
-    return null;
+    return user;
   }
 
   const handleSubmit = async (e) => {
@@ -128,7 +128,6 @@ export default function LoginPage() {
                 </div>
               </div>
             </CardContent>
-
             <CardFooter>
               <Button
                 type="submit"
